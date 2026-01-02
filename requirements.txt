@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy[asyncio]
+aiosqlite           # For local testing, can swap for asyncpg later
+httpx               # To call Ollama API
+tiktoken            # To count tokens
+passlib[bcrypt]     # For password hashing
+python-jose[cryptography] # For JWT tokens
+python-multipart    # For file uploads
