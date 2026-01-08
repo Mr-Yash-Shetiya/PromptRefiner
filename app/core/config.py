@@ -1,7 +1,7 @@
 from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
-    PROJECT_NAME: str = "LuminaRefine"
+    PROJECT_NAME: str = "PromptRefine"
     OLLAMA_URL: str = "http://localhost:11434"
     DATABASE_URL: str = "sqlite+aiosqlite:///./sql_app.db"
     SECRET_KEY: str = "your-secret-key-for-jwt"
@@ -36,5 +36,6 @@ settings = Settings()
     Easy to override per environment (.env or actual OS env vars).
     Safer for production secrets.
 
-    Don't need to redefine these variables in every file. Just import settings which is instance of class Settings from config.py
+    Don't need to redefine these variables in every file.
+    Just import settings which is instance of class Settings from config.py
 '''

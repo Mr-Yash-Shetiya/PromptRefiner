@@ -5,14 +5,9 @@ from app.core.config import settings
 
 app = FastAPI(title=settings.PROJECT_NAME)
 
-# Simple Health Check
-@app.get("/health")
-def health_check():
-    return {"status": "online", "model": "llama3"}
-
 @app.post("/refine", response_model=RefineResponse)
 async def refine_transcript(
-    text: str, 
+    text: str,  
     service: OllamaService = Depends()
 ):
     try:
